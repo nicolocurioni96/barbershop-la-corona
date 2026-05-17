@@ -1,6 +1,7 @@
 export const businessConfig = {
   // Identity
   name: "Barbershop La Corona",
+  category: "barbershop",
   tagline: "La tradizione del taglio perfetto, dal cuore di Bologna.",
   city: "Bologna",
 
@@ -8,6 +9,7 @@ export const businessConfig = {
   address: "Via del Lavoro, 1b, 40127 Bologna BO",
   phone: "+39 389 782 3218",
   email: "",
+  bookingUrl: "",
 
   // Online presence
   googleMapsUrl: "https://maps.google.com/?q=Via%20del%20Lavoro%2C%201b%2C%2040127%20Bologna%20BO",
